@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Amouzou K. Romaric — étudiant en informatique et réseaux, spécialisé en développement web et administration réseau." />
+    <title>Amouzou K. Romaric — Informatique et réseaux</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bonheur+Royale&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Libre+Barcode+39&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="Accueil — The nice guy"><span class="brand-tagline">The nice guy</span></a>
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <a href="#hero">Accueil</a><a href="#about">À propos</a><a href="#skills">Compétences</a><a href="#work">Projets</a><a href="#reviews">Avis</a>
+      </nav>
+      <div class="header-right">
+        <a class="contact-button" href="#contact">Me contacter <span aria-hidden="true">↗</span></a>
+      </div>
+      <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <img class="hero-portrait" src="assets/amouzou-romaric-portrait.png" alt="Portrait d’Amouzou K. Romaric" />
+        <h1 class="hero-title"><span>Amouzou</span><span>K.</span><span>Romaric</span></h1>
+        <div class="hero-bottom">
+          <a class="round-link" href="#work" aria-label="Découvrir les projets">↓</a>
+        </div>
+      </section>
+
+      <section class="about section-wrap" id="about">
+        <div class="about-copy"><p class="eyebrow">À propos de moi</p><h2>Qui suis-je ?</h2><p class="about-lead">Étudiant en troisième année d’informatique et réseaux, je possède des compétences qui ne demandent qu’à faire leurs preuves. Chaque projet est mené avec attention, curiosité et esprit critique, dans le but de résoudre des problèmes concrets avec précision, rapidité et clarté.</p>
+        </div>
+      </section>
+
+      <section class="skills section-wrap" id="skills">
+        <div class="section-heading"><div><p class="eyebrow">Compétences</p><h2>Mes spécialités</h2></div></div>
+        <div class="skill-grid">
+          <article class="skill-item">
+            <div class="skill-heading"><h3>Développement web</h3><span>45%</span></div>
+            <div class="skill-progress" role="progressbar" aria-label="Développement web" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45"><span style="width:45%"></span></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-heading"><h3>Configuration et installation d’outils informatiques, réseau et électroménagers</h3><span>60%</span></div>
+            <div class="skill-progress" role="progressbar" aria-label="Configuration et installation" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><span style="width:60%"></span></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-heading"><h3>Administration réseau</h3><span>95%</span></div>
+            <div class="skill-progress" role="progressbar" aria-label="Administration réseau" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span style="width:95%"></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="work section-wrap" id="work">
+        <div class="section-heading"><div><p class="eyebrow">Quelques projets récents</p><h2>Projets sélectionnés</h2></div></div>
+        <div class="project-grid">
+          <a class="project-card" href="#contact">
+            <img class="project-image" src="assets/imova-project.png" alt="Projet de site web pour IMOVA" />
+            <div class="project-meta"><div><h3>IMOVA</h3><p>Conception web</p></div><span>01 ↗</span></div>
+          </a>
+          <p class="project-note">Des solutions pensées et&nbsp;adaptées aux&nbsp;besoins du&nbsp;marché</p>
+          <a class="project-card project-card-assigam" href="#contact">
+            <img class="project-image" src="assets/assigam-project.png" alt="Projet de plateforme de vente en ligne pour ASSIGAME" />
+            <div class="project-meta"><div><h3>ASSIGAME</h3><p>Conception web et plateforme de vente en ligne</p></div><span>02 ↗</span></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="reviews section-wrap" id="reviews">
+        <div class="section-heading">
+          <div><p class="eyebrow">Avis</p><h2>Partagez votre expérience</h2></div>
+          <p class="review-intro">Votre retour compte et m’aide à progresser.</p>
+        </div>
+        <form class="review-form" id="review-form" action="https://formsubmit.co/ajax/amouzouromaric02@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nouvel avis sur votre portfolio" />
+          <input type="hidden" name="_template" value="table" />
+          <div class="review-fields">
+            <div class="form-field"><label for="review-name">Nom</label><input id="review-name" name="name" type="text" autocomplete="name" required /></div>
+            <div class="form-field"><label for="review-email">E-mail</label><input id="review-email" name="email" type="email" autocomplete="email" required /></div>
+          </div>
+          <fieldset class="review-rating">
+            <legend>Votre note</legend>
+            <div class="rating-options">
+              <label class="rating-option"><input name="rating" type="radio" value="5" /><span class="rating-star" aria-hidden="true">★</span><span class="sr-only">5 étoiles</span></label>
+              <label class="rating-option"><input name="rating" type="radio" value="4" /><span class="rating-star" aria-hidden="true">★</span><span class="sr-only">4 étoiles</span></label>
+              <label class="rating-option"><input name="rating" type="radio" value="3" /><span class="rating-star" aria-hidden="true">★</span><span class="sr-only">3 étoiles</span></label>
+              <label class="rating-option"><input name="rating" type="radio" value="2" /><span class="rating-star" aria-hidden="true">★</span><span class="sr-only">2 étoiles</span></label>
+              <label class="rating-option"><input name="rating" type="radio" value="1" required /><span class="rating-star" aria-hidden="true">★</span><span class="sr-only">1 étoile</span></label>
+            </div>
+          </fieldset>
+          <div class="form-field review-message"><label for="review-message">Votre avis</label><textarea id="review-message" name="review" rows="5" required></textarea></div>
+          <p class="review-hint" id="review-status" role="status" aria-live="polite">Votre avis sera transmis à FormSubmit pour envoi par e-mail. Aucune application de messagerie ne sera ouverte.</p>
+          <button class="review-submit" type="submit">Envoyer mon avis <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+      <section class="contact section-wrap" id="contact" aria-label="Contact">
+        <p class="contact-title">Prêt à donner vie à vos idées ?<br />Parlons de votre projet.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Visiter LinkedIn">
+            <img class="contact-logo contact-logo-linkedin" src="https://static.vecteezy.com/system/resources/previews/018/930/480/large_2x/linkedin-logo-linkedin-icon-transparent-free-png.png" alt="Logo LinkedIn" />
+          </a>
+          <a class="contact-link" href="mailto:amouzouromaric02@gmail.com" aria-label="Envoyer un e-mail">
+            <img class="contact-logo contact-logo-gmail" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Logo Gmail" />
+          </a>
+          <a class="contact-link" href="https://wa.me/22890128703" target="_blank" rel="noopener noreferrer" aria-label="Contacter sur WhatsApp">
+            <img class="contact-logo contact-logo-whatsapp" src="https://www.freepnglogos.com/uploads/whatsapp-png-logo-1.png" alt="Logo WhatsApp" />
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <div class="footer-links">
+        <span class="footer-tagline">The nice guy</span>
+        <div><small>Navigation</small><a href="#hero">Accueil</a><a href="#about">À propos</a><a href="#work">Projets</a><a href="#contact">Contact</a></div>
+        <div class="footer-socials"><small>Réseaux sociaux</small><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:amouzouromaric02@gmail.com">E-mail</a><a href="https://wa.me/22890128703" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Amouzou K. Romaric</span><span class="footer-barcode" aria-label="Code-barres HLODWIG">*HLODWIG*</span><a href="#hero">Retour en haut ↑</a></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
