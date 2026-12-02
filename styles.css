@@ -207,8 +207,8 @@ h1, h2, p { margin-top: 0; }
   .header-right { margin-right:12px; }
   .contact-button { gap:6px; }
   .hero { min-height:502px;height:max(502px, calc(94svh - 148px)); }
-  .hero-portrait { bottom:0;height:max(396.5px, 57.3svh);max-width:82%; }
-  .hero h1 { width:88%;font-size:calc(15vw - 16px); }
+  .hero-portrait { bottom:0;height:max(386.5px,calc(57.3svh - 10px));max-width:82%; }
+  .hero h1 { top:max(116px,calc(50% - 185px));width:88%;font-size:clamp(36px,calc(15vw - 16px),40px); }
   .section-heading h2 { font-size:37px; }
   .project-image { height:76vw;max-height:380px; }
   .project-visual,.project-wide .project-visual { height:76vw;max-height:380px; }
